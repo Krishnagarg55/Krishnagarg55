@@ -42,6 +42,7 @@ I’m a Computer Science student who enjoys turning ideas into working projects,
 |---|---|
 | [✋ Hand Gesture Laptop Control](https://github.com/Krishnagarg55/Hand-Gesture-recognition-) | Controls a laptop through webcam hand gestures |
 | [📊 Crypto Market Dashboard](https://github.com/Krishnagarg55/PowerBi-Finance-Project-) | Power BI dashboard comparing seven cryptocurrencies |
+| [🧠 Personal Assistant](https://github.com/Krishnagarg55/Perosnal-Assistant-) | My personal assistant project |
 
 ## ⚡ Currently
 
