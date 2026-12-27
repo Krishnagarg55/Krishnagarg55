@@ -14,8 +14,16 @@
   <a href="https://linkedin.com/in/krishna-garg-60a3b137a"><img height="42" src="https://img.shields.io/badge/Connect_with_me_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <img width="100%" src="./what-i-do.svg" alt="What I do: data science, generative AI, computer vision and AI automation" />
+## What I Do
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=4000&color=9D59EF&vCenter=true&width=700&lines=Data+Science+%3A+Insights+with+Python+and+Power+BI" alt="Data Science: insights with Python and Power BI" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=4000&color=F778BA&vCenter=true&width=700&lines=Generative+AI+%3A+LLMs+and+prompt+engineering" alt="Generative AI: LLMs and prompt engineering" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=4000&color=39C5CF&vCenter=true&width=700&lines=Computer+Vision+%3A+Hand+gesture+laptop+control" alt="Computer Vision: hand gesture laptop control" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=4000&color=56D364&vCenter=true&width=700&lines=AI+Automation+%3A+AI+agents+with+n8n" alt="AI Automation: AI agents with n8n" />
 </p>
 
 I learn best by building. Each project here helps me understand how code, data and AI can make everyday tasks easier.
