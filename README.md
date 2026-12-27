@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="./what-i-do.svg" alt="What I do: computer vision, Agentic Ai and AI automation" />
+  <img width="100%" src="./what-i-do.svg" alt="What I do: computer vision, Agentic Ai ,and AI automation" />
 </p>
 
 I learn best by building. Each project here helps me understand how code, data and AI can make everyday tasks easier.
