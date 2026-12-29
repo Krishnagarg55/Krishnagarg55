@@ -38,11 +38,11 @@ Key points
 
 ## 🚀 Projects
 
-| Project | What it does |
-|---|---|
-| ✋ Hand Gesture Laptop Control | Controls a laptop through webcam hand gestures |
-| 📊 Crypto Market Dashboard | Power BI dashboard comparing seven cryptocurrencies |
-| 🧠 Personal Assistant | My personal assistant project |
+| Project | What it does | Link |
+|---|---|---|
+| [✋ Hand Gesture Laptop Control](https://github.com/Krishnagarg55/Hand-Gesture-recognition-) |Controls a laptop through webcam hand gestures | [View code](https://github.com/Krishnagarg55/Hand-Gesture-recognition-) |
+| [📊 Crypto Market Dashboard](https://github.com/Krishnagarg55/PowerBi-Finance-Project-) | Power BI dashboard comparing seven cryptocurrencies | [View code](https://github.com/Krishnagarg55/PowerBi-Finance-Project-) |
+| [🧠 Personal Assistant](https://github.com/Krishnagarg55/Perosnal-Assistant-) | My personal assistant project | [View code](https://github.com/Krishnagarg55/Perosnal-Assistant-) |
 
 ## ⚡ Currently
 
