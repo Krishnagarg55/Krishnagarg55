@@ -40,9 +40,11 @@ Key points
 
 | Project | What it does | Link |
 |---|---|---|
-| [✋ Hand Gesture Laptop Control](https://github.com/Krishnagarg55/Hand-Gesture-recognition-) |Controls a laptop through webcam hand gestures | [View code](https://github.com/Krishnagarg55/Hand-Gesture-recognition-) |
+| [✋ Hand Gesture Laptop Control](https://github.com/Krishnagarg55/Hand-Gesture-recognition-) | Controls a laptop through webcam hand gestures | [View code](https://github.com/Krishnagarg55/Hand-Gesture-recognition-) |
 | [📊 Crypto Market Dashboard](https://github.com/Krishnagarg55/PowerBi-Finance-Project-) | Power BI dashboard comparing seven cryptocurrencies | [View code](https://github.com/Krishnagarg55/PowerBi-Finance-Project-) |
 | [🧠 Personal Assistant](https://github.com/Krishnagarg55/Perosnal-Assistant-) | My personal assistant project | [View code](https://github.com/Krishnagarg55/Perosnal-Assistant-) |
+| [🤖 AI-Powered Data Analysis](https://github.com/Krishnagarg55/Ai-Powered-Data-Analysis-) | Uses AI to help analyse data | [View code](https://github.com/Krishnagarg55/Ai-Powered-Data-Analysis-) |
+
 
 ## ⚡ Currently
 
